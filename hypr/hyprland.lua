@@ -52,7 +52,7 @@ local menu = "rofi -show run"
 hl.on("hyprland.start", function () 
 hl.exec_cmd(terminal)
     hl.exec_cmd("waybar")
-    hl.exec_cmd("swaybg -i /$HOME/Downloads/saturn.png")
+    hl.exec_cmd("swaybg -i /$HOME/.config/walls/saturn.png")
     hl.exec_cmd("qs")
 
 end)

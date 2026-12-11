@@ -22,3 +22,5 @@ cd /tmp
 curl -fL https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DepartureMono.tar.xz -o DepartureMono.tar.xz
 tar -xf DepartureMono.tar.xz -C ~/.local/share/fonts/
 fc-cache -fv
+
+(if u use this one u have to change the font name to "DepartureMono Nerd Font" on waybar, rofi, and kitty)

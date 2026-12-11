@@ -1,0 +1,24 @@
+things u need
+
+programs:
+kitty (terminal)
+quickshell (bar & system overview)
+rofi (app launcher)
+fastfetch (fetching)
+cava (music visualizer
+swaybg (wallpapers)
+hyprland (window manager)
+
+font:
+departure mono nerd font
+https://departuremono.com/
+
+for nixos:
+nerd-fonts.departure-mono
+
+other distros:
+mkdir -p ~/.local/share/fonts
+cd /tmp
+curl -fL https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DepartureMono.tar.xz -o DepartureMono.tar.xz
+tar -xf DepartureMono.tar.xz -C ~/.local/share/fonts/
+fc-cache -fv

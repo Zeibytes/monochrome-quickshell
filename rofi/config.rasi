@@ -1,0 +1,127 @@
+* {
+    bg:          #0d0d0d;
+    bg-alt:      #262626;
+    fg:          #8c8c8c;
+    fg-selected: #ffffff;
+    border-main: #ffffff;
+    border-sub:  #595959;
+
+    text-color: @fg;
+
+    font: "DepartureMono Nerd Font 13";
+}
+
+window {
+    width: 750px;
+    height: 420px;
+
+    background-color: @bg;
+    border: 2px;
+    border-color: @border-main;
+    border-radius: 0px;
+    padding: 0px;
+}
+
+mainbox {
+    orientation: horizontal;
+    children: [ "image-panel", "content-panel" ];
+
+    background-color: @bg;
+    spacing: 0px;
+    padding: 0px;
+}
+
+image-panel {
+    expand: false;
+    width: 350px;
+
+    background-color: @bg;
+    background-image: url("/home/zei/Downloads/flat,750x,075,f-pad,750x1000,f8f8f8.png", width);
+}
+
+content-panel {
+    orientation: vertical;
+    children: [ "inputbar", "listview" ];
+
+    background-color: @bg;
+    margin: 10px;
+    spacing: 5px;
+}
+
+inputbar {
+    children: [ "entry" ];
+
+    margin: 5px;
+    padding: 5px;
+
+    border: 0px 0px 1px 0px;
+    border-color: @border-sub;
+
+    background-color: @bg;
+}
+
+entry {
+    background-color: @bg;
+    text-color: @fg-selected;
+
+    font: "DepartureMono Nerd Font Bold 13";
+
+    placeholder: "Search...";
+    placeholder-color: @fg;
+}
+
+listview {
+    lines: 10;
+    columns: 1;
+    fixed-height: false;
+    scrollbar: false;
+
+    border: 0px;
+    spacing: 2px;
+
+    background-color: @bg;
+}
+
+element {
+    padding: 3px 5px;
+    margin: 0px;
+    border-radius: 0px;
+
+    background-color: @bg;
+    text-color: @fg;
+}
+
+element normal.normal,
+element alternate.normal,
+element normal.active,
+element alternate.active,
+element normal.urgent,
+element alternate.urgent {
+    background-color: @bg;
+    text-color: @fg;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @bg-alt;
+    text-color: @fg-selected;
+
+    font: "DepartureMono Nerd Font Bold 13";
+}
+
+element-icon {
+    size: 20px;
+    margin: 0px 8px 0px 0px;
+
+    background-color: transparent;
+}
+
+element-text {
+    vertical-align: 0.5;
+
+    background-color: transparent;
+    text-color: inherit;
+
+    highlight: bold #ffffff;
+}

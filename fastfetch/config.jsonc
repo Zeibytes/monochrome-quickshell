@@ -1,0 +1,189 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "builtin",
+    "source": "nixos",
+    "color": {
+    "1": "#FFFFFF",
+    "2": "#F0F0F0",
+    "3": "#DCDCDC",
+    "4": "#C5C5C5",
+    "5": "#AAAAAA",
+    "6": "#909090"
+    },
+    "padding": {
+      "top": 2,
+      "left": 2
+    }
+  },
+
+  "display": {
+    "key": {
+      "width": 15
+    },
+    "color": "#D8D8E8",
+    "separator": " ⟡ "
+  },
+
+  "modules": [
+    "break",
+
+    {
+      "type": "title",
+      "format": "{6}",
+      "color": "#E8E8EC"
+    },
+
+    {
+      "type": "separator",
+      "string": "────── ⋆｡°✩ ──────",
+      "color": "#777780"
+    },
+
+    {
+      "type": "os",
+      "key": " OS       ",
+      "keyColor": "#D0D0D8",
+      "format": "NixOS (Btw)"
+    },
+    {
+      "type": "host",
+      "key": "󰌢 Host     ",
+      "keyColor": "#D0D0D8"
+    },
+    {
+      "type": "kernel",
+      "key": "󰌽 Kernel   ",
+      "keyColor": "#D0D0D8",
+      "format": "{1} {2}"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Packages ",
+      "keyColor": "#D0D0D8"
+    },
+    {
+      "type": "shell",
+      "key": "󰆍 Shell    ",
+      "keyColor": "#D0D0D8"
+    },
+    {
+      "type": "terminal",
+      "key": "󰞷 Terminal ",
+      "keyColor": "#D0D0D8"
+    },
+
+    "break",
+
+    {
+      "type": "uptime",
+      "key": "󰥔 Uptime   ",
+      "keyColor": "#B8C0CC"
+    },
+    {
+      "type": "datetime",
+      "key": "󰃭 Date     ",
+      "keyColor": "#B8C0CC"
+    },
+    {
+      "type": "display",
+      "key": "󰍹 Display  ",
+      "keyColor": "#B8C0CC"
+    },
+    {
+      "type": "de",
+      "key": "󰧨 Desktop  ",
+      "keyColor": "#B8C0CC"
+    },
+    {
+      "type": "wm",
+      "key": "󱂬 WM       ",
+      "keyColor": "#B8C0CC"
+    },
+    {
+      "type": "wmtheme",
+      "key": "󰉼 WM Theme ",
+      "keyColor": "#B8C0CC"
+    },
+
+    "break",
+
+    {
+      "type": "board",
+      "key": "󰚗 Device   ",
+      "keyColor": "#A6A6B0",
+      "format": "$200-PC"
+    },
+    {
+      "type": "bios",
+      "key": "󰒓 BIOS     ",
+      "keyColor": "#A6A6B0",
+      "format": "{4}"
+    },
+    {
+      "type": "cpu",
+      "key": "󰻠 CPU      ",
+      "temp": true,
+      "showPeCoreCount": true,
+      "keyColor": "#A6A6B0",
+      "format": "{1}"
+    },
+    {
+      "type": "gpu",
+      "key": "󰢮 GPU      ",
+      "temp": true,
+      "keyColor": "#A6A6B0",
+      "format": "{1} {2} {4}"
+    },
+    {
+      "type": "memory",
+      "key": "󰍛 RAM      ",
+      "keyColor": "#A6A6B0",
+      "format": "{1} / {2} {3}"
+    },
+    {
+      "type": "swap",
+      "key": "󰓡 Swap     ",
+      "keyColor": "#A6A6B0",
+      "format": "{1} / {2} {3}"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Disk     ",
+      "keyColor": "#A6A6B0",
+      "format": "{1} / {2} {3}"
+    },
+
+    "break",
+
+    {
+      "type": "battery",
+      "key": "󰁹 Battery  ",
+      "keyColor": "#D8D8E8"
+    },
+    {
+      "type": "poweradapter",
+      "key": "󰚥 Power    ",
+      "keyColor": "#D8D8E8"
+    },
+    {
+      "type": "locale",
+      "key": "󰗊 Locale   ",
+      "keyColor": "#D8D8E8"
+    },
+
+    {
+      "type": "separator",
+      "string": "────── ⋆｡°✩ ──────",
+      "color": "#777780"
+    },
+
+    {
+      "type": "colors",
+      "paddingLeft": 2,
+      "paddingRight": 2,
+      "symbol": "circle"
+    }
+  ]
+}

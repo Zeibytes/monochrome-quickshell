@@ -25,4 +25,9 @@ fc-cache -fv
 
 (if u use this one u have to change the font name to "DepartureMono Nerd Font" on waybar, rofi, and kitty)
 
-put these files on /home/yourusername/.config
+if you don't know how to use the dots, here's a quick tutorial:
+1. download it
+2. unzip it
+Optional (but recommended): install departure mono nerd font
+3. put these files on /home/yourusername/.config
+4. enjoy!

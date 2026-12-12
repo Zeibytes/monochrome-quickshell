@@ -31,4 +31,5 @@ if you don't know how to use the dots, here's a quick tutorial:
 2. unzip it
 Optional (but recommended): install departure mono nerd font
 3. put these files inside /home/yourusername/.config
+(before u do this, make sure to edit the hyprland.lua. change the resolution and refresh rate to match ur monitor)
 4. enjoy!

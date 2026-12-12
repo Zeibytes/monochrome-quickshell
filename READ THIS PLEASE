@@ -24,3 +24,5 @@ tar -xf DepartureMono.tar.xz -C ~/.local/share/fonts/
 fc-cache -fv
 
 (if u use this one u have to change the font name to "DepartureMono Nerd Font" on waybar, rofi, and kitty)
+
+put these files on /home/yourusername/.config

@@ -27,6 +27,7 @@ fc-cache -fv
 
 if you don't know how to use the dots, here's a quick tutorial:
 1. download it
+(u can downloading straight from github's website or "https://github.com/Zeibytes/monochrome-quickshell" from the terminal)
 2. unzip it
 Optional (but recommended): install departure mono nerd font
 3. put these files on /home/yourusername/.config
